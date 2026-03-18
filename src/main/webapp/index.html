@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Event Management | Register</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        background: linear-gradient(135deg, #4A00E0, #8E2DE2);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        width: 950px;
+        height: 550px;
+        background: #fff;
+        border-radius: 20px;
+        display: flex;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    /* LEFT SIDE (FORM) */
+    .left {
+        width: 50%;
+        padding: 50px;
+    }
+
+    .left h2 {
+        margin-bottom: 20px;
+        color: #333;
+    }
+
+    .input-box {
+        margin-bottom: 15px;
+    }
+
+    .input-box input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    .input-box input:focus {
+        border-color: #8E2DE2;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        background: #8E2DE2;
+        color: #fff;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+        margin-top: 10px;
+    }
+
+    .btn:hover {
+        background: #4A00E0;
+    }
+
+    .login-link {
+        margin-top: 15px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .login-link a {
+        color: #8E2DE2;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    /* RIGHT SIDE (INFO PANEL) */
+    .right {
+        width: 50%;
+        background: linear-gradient(135deg, #8E2DE2, #4A00E0);
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .right h1 {
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .right p {
+        font-size: 14px;
+        width: 80%;
+    }
+</style>
+
+
+</head>
+<body>
+
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+        <h2>Create Account</h2>
+
+        <form action="RegisterServlet" method="post">
+
+            <div class="input-box">
+                <input type="text" name="name" placeholder="Full Name" required>
+            </div>
+
+            <div class="input-box">
+                <input type="email" name="email" placeholder="Email Address" required>
+            </div>
+
+            <div class="input-box">
+                <input type="password" name="password" placeholder="Password" required>
+            </div>
+
+            <button type="submit" class="btn">Register</button>
+
+            <div class="login-link">
+                Already have an account?
+                <a href="login.jsp">Login</a>
+            </div>
+
+        </form>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+        <h1>Join Smart Events</h1>
+        <p>Discover and manage events easily. Create your account and get started today.</p>
+    </div>
+
+</div>
+
+
+</body>
+</html>
